@@ -14,6 +14,7 @@ ik是较早作中文分词的工具，其效果也是得到多数用户认同。
 
 首先就是就在下载ik的原码的最新版本，然后自己实现一个TokenizerFactory。
 
+/**java/
 <fieldType name="text_ik" class="solr.TextField" positionIncrementGap="100">
   <analyzer type="index">
     <tokenizer class="org.wltea.analyzer.lucene.IKAnalyzerTokenizerFactory"  useSmart="false"/>
